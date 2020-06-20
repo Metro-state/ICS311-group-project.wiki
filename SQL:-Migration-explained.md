@@ -29,7 +29,7 @@ I have written a small and easy-to-use migration tool that would allow us to do 
   - ```migrate up```
   - this commands updates the version of the schema to the latest
 - Upload the .sql file to the remote repository for team members
-  - ```git remote add <sql>.sql```
+  - ```git add <sql>.sql```
   - ```git commit -m "A meaningful message"```
   - ```git push origin <branch>```
 - Once the .sql file looks good and is merged into master, members will pull the changes
