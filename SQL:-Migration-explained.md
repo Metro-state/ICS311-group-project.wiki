@@ -11,7 +11,7 @@ everyone in the team must also update their database to match his/her.
 - to version the schema accordingly
 - to generate a version for each time the schema is change
 
-I have written a small and easy-to-use migration tool that would allow us to do just that.
+I have written a small and easy-to-use migration tool (written in PHP) that would allow us to do that.
 
 ## The life cycle of schema changes:
 - I want to set up the table that records what version of the schema:
@@ -19,7 +19,7 @@ I have written a small and easy-to-use migration tool that would allow us to do 
   - this command sets up the table to store the version of the database
 - When I want to make changes to the database:
   - I put any modifications of the SQL database into a .SQL file under the /sql directory
-  - the convention for .SQL files that have not been versioned takes the form X_<filename>.sql
+  - the convention for .SQL file name that have not been versioned: ```X_<filename>.sql```
   - this convention ensures that the .SQL have not yet been versioned
 - When I am ready to upload the SQL file for my peers to update their schemas:
   - ```migrate add X_<filename>.sql```
@@ -32,7 +32,7 @@ I have written a small and easy-to-use migration tool that would allow us to do 
   - ```git add <sql>.sql```
   - ```git commit -m "A meaningful message"```
   - ```git push origin <branch>```
-- Once the .sql file looks good and is merged into master, members will pull the changes
+- Once the .sql file looks good and has been merged into master, members will pull the changes
   - ```git pull``` to pull the new changes
   - ```migrate up``` to update the schema to the latest version and match other developers
 
