@@ -11,7 +11,7 @@ everyone in the team must also update their database to match his/her.
 - to version the schema accordingly
 - to generate a version for each time the schema is change
 
-I have written a small and easy-to-use migration tool (written in PHP) that would allow us to do that.
+I have written a small and easy-to-use [migration tool](https://github.com/Metro-state/ICS311-group-project/blob/master/migrate.php) (written in PHP) that would allow us to do that.
 
 ## The life cycle of schema changes:
 - I want to set up the table that records what version of the schema:
