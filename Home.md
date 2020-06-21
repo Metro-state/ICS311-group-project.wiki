@@ -8,4 +8,4 @@ Welcome to the ICS311-group-project wiki!
 
 ## Schema Design
 [Schema Requirement](https://github.com/Metro-state/ICS311-group-project/wiki/SQL:-Schema-Requirements)
-- [iteration 1](https://github.com/Metro-state/ICS311-group-project/wiki/SQL:-Schema-Design)
+- [iteration 1](https://github.com/Metro-state/ICS311-group-project/wiki/SQL:-Schema-Design-(it%231))
