@@ -5,3 +5,6 @@ Welcome to the ICS311-group-project wiki!
 
 ## Further Information
 - To understand versioning of the Database, read [SQL: Migration explained](https://github.com/Metro-state/ICS311-group-project/wiki/SQL:-Migration-explained)
+
+## Schema Design
+[SQL: Schema Design](https://github.com/Metro-state/ICS311-group-project/wiki/SQL:-Schema-Design)
