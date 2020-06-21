@@ -22,3 +22,5 @@
 ### [C] Extended data (People)
 || **movie_meta** |
 |---|---|
+
+_ER diagram to be posted_
