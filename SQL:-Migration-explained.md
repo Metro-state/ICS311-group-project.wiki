@@ -45,6 +45,8 @@ I have written a small and easy-to-use [migration tool](https://github.com/Metro
 | `migrate version` | **(TODO)** Grabs the current version of the Schema |
 | `migrate up <version>` | **(TODO)** Selects a specific version to migrate |
 | `migrate down <version>` | **(TODO)** Selects a specific version to revert |
+| `migrate list-versions` | **(TODO)** Lists all the migrations that have been performed |
+| `migrate list-up` | **(TODO)** Lists all the migrations have not yet been performed |
 
 ## Requirements
 - PHP 7.3.17
