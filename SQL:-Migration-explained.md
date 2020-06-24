@@ -46,4 +46,7 @@ I have written a small and easy-to-use [migration tool](https://github.com/Metro
 | `migrate up <version>` | **(TODO)** Selects a specific version to migrate |
 | `migrate down <version>` | **(TODO)** Selects a specific version to revert |
 
-
+## Requirements
+- PHP 7.3.17
+- MySQL
+- Add PHP path to environment variable
