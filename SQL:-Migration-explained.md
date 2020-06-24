@@ -36,5 +36,14 @@ I have written a small and easy-to-use [migration tool](https://github.com/Metro
   - ```git pull``` to pull the new changes
   - ```migrate up``` to update the schema to the latest version and match other developers
 
+## Commands
+| Commands | Description |
+| --- | --- |
+| `migrate init` | Sets up the versioning schema to keep track of migrations |
+| `migrate add X_<filename>.sql` | Adds a versioning to the schema script |
+| `migrate up` | Updates the schema to the latest version and applies **ALL** migrations |
+| `migrate version` | **(TODO)** Grabs the current version of the Schema |
+| `migrate up <version>` | **(TODO)** Selects a specific version to migrate |
+| `migrate down <version>` | **(TODO)** Selects a specific version to revert |
 
 
